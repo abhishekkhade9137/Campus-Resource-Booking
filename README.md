@@ -82,6 +82,8 @@ The `UNIQUE` constraint is the critical safety mechanism — it's enforced by Po
 - Node.js 18+
 - Docker (for PostgreSQL)
 
+> **Dependencies are automatically isolated** via `node_modules/` — no virtual environment needed. Each project has its own `package.json` and dependencies never conflict across Node.js projects.
+
 ### Step 1 — Start PostgreSQL
 ```bash
 docker run -d --name postgres \
